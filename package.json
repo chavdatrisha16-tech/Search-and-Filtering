@@ -1,0 +1,12 @@
+{
+  "name": "search-sort-filter-rest-api",
+  "version": "1.0.0",
+  "description": "REST API with repository and controller layers for search, sort, filter and pagination",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

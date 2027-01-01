@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search, Sort & Filter Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">NODE.JS · EXPRESS · REST API</p>
+      <h1>Search & Filtering</h1>
+      <p class="sub">Explore 500 sample products using combined search and filters.</p>
+    </header>
+
+    <section class="filters">
+      <label class="wide">Search<input id="search" placeholder="Product name or category"></label>
+      <label>Category<select id="category"><option value="">All categories</option><option>Electronics</option><option>Books</option><option>Clothing</option><option>Home</option><option>Sports</option></select></label>
+      <label>Min price<input id="minPrice" type="number" min="0" placeholder="0"></label>
+      <label>Max price<input id="maxPrice" type="number" min="0" placeholder="5000"></label>
+      <label>Stock<select id="inStock"><option value="">All</option><option value="true">In stock</option><option value="false">Out of stock</option></select></label>
+      <label>Sort by<select id="sortBy"><option value="id">Default</option><option value="name">Name</option><option value="category">Category</option><option value="price">Price</option></select></label>
+      <label>Order<select id="order"><option value="asc">Ascending</option><option value="desc">Descending</option></select></label>
+      <button id="reset">Reset filters</button>
+    </section>
+
+    <section class="bar"><span id="summary">Loading...</span><label>Rows <select id="limit"><option>10</option><option selected>20</option><option>50</option><option>100</option></select></label></section>
+    <div class="table-wrap">
+      <table><thead><tr><th>ID</th><th>Product</th><th>Category</th><th>Price</th><th>Availability</th></tr></thead><tbody id="products"></tbody></table>
+    </div>
+    <nav><button id="prev">Previous</button><span id="pageInfo">Page 1</span><button id="next">Next</button></nav>
+    <p class="foot">REST endpoint: <code>GET /api/products</code></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
